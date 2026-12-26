@@ -59,4 +59,4 @@ https://hub.fastgit.org/RxinnotRstar/Rxinns-video-museum
 
 抖音：35663760705
 
-[哔哩哔哩](https://space.bilibili.com/1625126766）
+哔哩哔哩：https://space.bilibili.com/1625126766
